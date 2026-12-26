@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relay | IoT Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>Relay<span>.</span></h2>
+        <p class="muted">IoT MANAGEMENT</p>
+
+        <nav>
+            <a class="active" href="#overview">Overview</a>
+            <a href="#devices">Devices</a>
+            <a href="#lights">Smart Lighting</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            Backend connection
+        </div>
+    </aside>
+
+    <main class="main">
+
+        <header>
+            <div>
+                <h1>Device Management</h1>
+                <p>Manage and monitor your IoT infrastructure.</p>
+            </div>
+            <span class="system-status">● Relay API</span>
+        </header>
+
+        <section class="auth-panel">
+            <label for="adminToken">Administrator API token</label>
+            <div class="auth-row">
+                <input id="adminToken" type="password"
+                       placeholder="Enter admin token">
+                <button id="saveToken">Connect</button>
+            </div>
+            <small>For local development. Do not expose an admin token in a public browser.</small>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <span>Registered devices</span>
+                <h2 id="totalDevices">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Online devices</span>
+                <h2 id="onlineDevices">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Banned devices</span>
+                <h2 id="bannedDevices">0</h2>
+            </div>
+        </section>
+
+        <section id="devices" class="panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Registered Devices</h2>
+                    <p>Manage your ESP32 hardware.</p>
+                </div>
+
+                <button id="openRegister">+ Add Device</button>
+            </div>
+
+            <div id="deviceList" class="device-grid">
+                <p>Connect to your backend to load devices.</p>
+            </div>
+        </section>
+
+        <section id="lights" class="panel">
+            <div class="panel-header">
+                <div>
+                    <h2>Smart Lighting</h2>
+                    <p>Control registered ESP32 relay outputs.</p>
+                </div>
+            </div>
+
+            <div id="lightList" class="device-grid">
+                <p>Light states will appear after devices report telemetry.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Register Device Modal -->
+    <div id="registerModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="close" id="closeRegister">×</button>
+
+            <h2>Register New Device</h2>
+            <p>Authorize a new ESP32 to join Relay.</p>
+
+            <form id="registerForm">
+
+                <label>Device ID</label>
+                <input name="device_id"
+                       placeholder="RELAY-ESP32-003"
+                       maxlength="100" required>
+
+                <label>Device Name</label>
+                <input name="name"
+                       placeholder="Kitchen Controller"
+                       maxlength="150" required>
+
+                <label>Device Type</label>
+                <select name="device_type">
+                    <option>ESP32-WROVER</option>
+                    <option>ESP32-WROOM</option>
+                    <option>ESP32-S3</option>
+                    <option>ESP8266</option>
+                </select>
+
+                <label>Location</label>
+                <input name="location"
+                       placeholder="Kitchen">
+
+                <button type="submit">Register Device</button>
+            </form>
+
+            <div id="registrationResult" class="result hidden"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
