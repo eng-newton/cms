@@ -15,8 +15,8 @@ CMS is split into three layers:
 ### 2. Registering a Controller
 ![Controller Registration](screenshots/registering.png)
 
-### 3. Connecting to Connected Devices
-![Device Management](screenshots/connect.png)
+### 3. Replace the Token in the firmware Code to Connect the Controller
+![Device Management](screenshots/token.png)
 
 ### 4. Registered Controllers
 ![Registered Controllers](screenshots/registered.png)
