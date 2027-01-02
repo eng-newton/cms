@@ -8,16 +8,20 @@ Controller Manager  A centralized platform for registering, connecting, monitori
 ![CMS Dashboard](screenshots/overview.png)
 
 ## 2. Registering a Controller
-![Controller Registration](screenshots/register-controller.png)
+![Controller Registration](screenshots/registering.png)
 
-## 3. Assigning a Controller
-![Robot Assignment](screenshots/robot-assignment.png)
-
-## 4. Managing Connected Devices
+## 3. Connecting to Connected Devices
 ![Device Management](screenshots/device-management.png)
 
-## 5. Monitoring and Remote Control
-![Device Monitoring](screenshots/device-monitoring.png)
+## 4. Registered Controllers
+![Robot Assignment](screenshots/registered.png)
+
+## 5. Server Running
+![Robot Assignment](screenshots/server.png)
+
+
+
+
 
 ## Technology Stack
 
