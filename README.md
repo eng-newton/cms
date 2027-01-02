@@ -8,7 +8,7 @@ Controller Manager  A centralized platform for registering, connecting, monitori
 ## System Architecture
 
 ## 1. Dashboard Overview
-![CMS Dashboard](screenshots/dashboard.png)
+![CMS Dashboard](screenshots/overview.png)
 
 ## 2. Registering a Controller
 ![Controller Registration](screenshots/register-controller.png)
